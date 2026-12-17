@@ -7,6 +7,20 @@ such as `0.4.0-2`.
 
 ## [Unreleased]
 
+## [0.6.0-1] - 2026-12-16
+
+### Changed
+
+- The app carries cheesecloth 0.6.0. Its node keys are of a new kind, so
+  networks from older releases can't be upgraded in place. On a Mac that
+  ran an older release, the daemon doesn't start until its state directory
+  is removed. Choose Quit in the menu, remove the directory, then open the
+  app again and make or join a network:
+
+  ```sh
+  sudo rm -r "/Library/Application Support/cheesecloth"
+  ```
+
 ## [0.5.0-4] - 2026-10-24
 
 ### Changed

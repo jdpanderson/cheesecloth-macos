@@ -1,7 +1,7 @@
 # What the installer packages. The format is in "Contracts" in
 # docs/REPOSITORIES.md of cheesecloth.
-release = "0.5.0"
+release = "0.6.0"
 
 [sha256]
-aarch64-apple-darwin = "a03aa64e7319a96d007e854922d977aafcc02e5e743bca962e9977726b4e964c"
-x86_64-apple-darwin = "cc78cc505ec097dbee2d6318579b9f928a0cc4edd58dc33199987e26ff5f02ad"
+aarch64-apple-darwin = "0a916cc3af3f4d148657c59c62dfd09b7af57f3cbf7304c7d8f0aa460bf15495"
+x86_64-apple-darwin = "b75ddb69e2a259a79fae526ff54231cff3a99b1369271120b0fcb6b67646b991"

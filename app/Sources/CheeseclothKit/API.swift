@@ -298,6 +298,7 @@ public struct Config: Codable, Sendable, Equatable {
     public var strictSecurity: Bool
     public var bufferNodes: Int
     public var catchUpDays: Int
+    public var maxMembers: Int
     public var ipv4Range: String
     public var ipv6Prefix: String
 }
